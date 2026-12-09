@@ -52,34 +52,27 @@
     ]
   }
   </script>
-  <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet" />
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          colors: {
-            flame: '#E63C1E',
-            'flame-orange': '#FF6B35',
-            'flame-deep': '#B02D12',
-            'surface': '#111111',
-            'surface-2': '#1A1A1A',
-            'surface-3': '#242424',
-            'italian-green': '#009246',
-          },
-          fontFamily: {
-            display: ['Oswald', 'sans-serif'],
-            body: ['Inter', 'sans-serif'],
-            serif: ['Playfair Display', 'serif'],
-          },
-        }
-      }
-    }
-  </script>
   <style>
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; border-width: 0; border-style: solid; border-color: #e5e7eb; }
+    /* osnovna ponastavitev (prej jo je dodajal Tailwind CDN) */
+    html { line-height: 1.5; -webkit-text-size-adjust: 100%; tab-size: 4; }
+    body { line-height: inherit; }
+    h1, h2, h3, h4, h5, h6 { font-size: inherit; font-weight: inherit; }
+    a { color: inherit; text-decoration: inherit; }
+    b, strong { font-weight: bolder; }
+    button, input, optgroup, select, textarea { font-family: inherit; font-feature-settings: inherit; font-size: 100%; font-weight: inherit; line-height: inherit; letter-spacing: inherit; color: inherit; }
+    button, select { text-transform: none; }
+    button, input:where([type='button']), input:where([type='submit']) { -webkit-appearance: button; background-color: transparent; background-image: none; }
+    ol, ul, menu { list-style: none; }
+    textarea { resize: vertical; }
+    input::placeholder, textarea::placeholder { opacity: 1; color: #9ca3af; }
+    button, [role="button"] { cursor: pointer; }
+    img, svg, video, canvas { display: block; vertical-align: middle; }
+    img, video { max-width: 100%; height: auto; }
+    [hidden] { display: none; }
     html { scroll-behavior: smooth; }
     body { background: #0A0A0A; color: #fff; font-family: 'Inter', sans-serif; }
 
@@ -561,9 +554,9 @@
 
     <!-- Product image gallery -->
     <div class="hero-gallery hidden-mobile">
-      <img class="hero-product-img" src="Slike_izdelkov/pizza-v-peci.jpg" alt="Neapeljska pica Due Flame" />
-      <img class="hero-product-img" src="Slike_izdelkov/pizza-na-lopatici.jpg" alt="Neapeljska pica Due Flame" />
-      <img class="hero-product-img" src="Slike_izdelkov/pizza-bazilika.jpg" alt="Neapeljska pica Due Flame" />
+      <img class="hero-product-img" src="Slike_izdelkov/pizza-v-peci.webp" alt="Neapeljska pica Due Flame" />
+      <img class="hero-product-img" src="Slike_izdelkov/pizza-na-lopatici.webp" alt="Neapeljska pica Due Flame" />
+      <img class="hero-product-img" src="Slike_izdelkov/pizza-bazilika.webp" alt="Neapeljska pica Due Flame" />
     </div>
   </div>
 
@@ -716,31 +709,31 @@
         </div>
         <!-- Slide 2 -->
         <div class="about-slide" style="position:absolute;inset:0;transition:opacity 1.2s ease;opacity:0;z-index:1;">
-          <img src="Slike_izdelkov/pizza-v-peci.jpg" alt="Neapeljska pica Due Flame" style="width:100%;height:100%;object-fit:cover;" />
+          <img src="Slike_izdelkov/pizza-v-peci.webp" alt="Neapeljska pica Due Flame" loading="lazy" style="width:100%;height:100%;object-fit:cover;" />
         </div>
         <!-- Slide 3 -->
         <div class="about-slide" style="position:absolute;inset:0;transition:opacity 1.2s ease;opacity:0;z-index:1;">
-          <img src="Slike_izdelkov/pizza-na-lopatici.jpg" alt="Neapeljska pica Due Flame" style="width:100%;height:100%;object-fit:cover;" />
+          <img src="Slike_izdelkov/pizza-na-lopatici.webp" alt="Neapeljska pica Due Flame" loading="lazy" style="width:100%;height:100%;object-fit:cover;" />
         </div>
         <!-- Slide 4 -->
         <div class="about-slide" style="position:absolute;inset:0;transition:opacity 1.2s ease;opacity:0;z-index:1;">
-          <img src="Slike_izdelkov/pizza-bazilika.jpg" alt="Neapeljska pica Due Flame" style="width:100%;height:100%;object-fit:cover;" />
+          <img src="Slike_izdelkov/pizza-bazilika.webp" alt="Neapeljska pica Due Flame" loading="lazy" style="width:100%;height:100%;object-fit:cover;" />
         </div>
         <!-- Slide 5 -->
         <div class="about-slide" style="position:absolute;inset:0;transition:opacity 1.2s ease;opacity:0;z-index:1;">
-          <img src="Slike_izdelkov/pizza-v-skatli.jpg" alt="Pica Due Flame v škatli" loading="lazy" style="width:100%;height:100%;object-fit:cover;" />
+          <img src="Slike_izdelkov/pizza-v-skatli.webp" alt="Pica Due Flame v škatli" loading="lazy" style="width:100%;height:100%;object-fit:cover;" />
         </div>
         <!-- Slide 6 -->
         <div class="about-slide" style="position:absolute;inset:0;transition:opacity 1.2s ease;opacity:0;z-index:1;">
-          <img src="Slike_izdelkov/pec-ooni.jpg" alt="Peč za pice Due Flame" loading="lazy" style="width:100%;height:100%;object-fit:cover;" />
+          <img src="Slike_izdelkov/pec-ooni.webp" alt="Peč za pice Due Flame" loading="lazy" style="width:100%;height:100%;object-fit:cover;" />
         </div>
         <!-- Slide 7 -->
         <div class="about-slide" style="position:absolute;inset:0;transition:opacity 1.2s ease;opacity:0;z-index:1;">
-          <img src="Slike_izdelkov/skatle-pizza.jpg" alt="Škatle za pice Due Flame" loading="lazy" style="width:100%;height:100%;object-fit:cover;" />
+          <img src="Slike_izdelkov/skatle-pizza.webp" alt="Škatle za pice Due Flame" loading="lazy" style="width:100%;height:100%;object-fit:cover;" />
         </div>
         <!-- Slide 8 -->
         <div class="about-slide" style="position:absolute;inset:0;transition:opacity 1.2s ease;opacity:0;z-index:1;">
-          <img src="Slike_izdelkov/testo.jpg" alt="Testo za pice Due Flame" loading="lazy" style="width:100%;height:100%;object-fit:cover;" />
+          <img src="Slike_izdelkov/testo.webp" alt="Testo za pice Due Flame" loading="lazy" style="width:100%;height:100%;object-fit:cover;" />
         </div>
         <div style="position:absolute;inset:0;background:linear-gradient(135deg,rgba(230,60,30,0.12),transparent 60%);mix-blend-mode:multiply;pointer-events:none;z-index:3;"></div>
         <div style="position:absolute;inset:0;background:radial-gradient(ellipse at center, transparent 40%, rgba(0,0,0,0.55) 100%);pointer-events:none;z-index:3;"></div>
@@ -934,6 +927,10 @@
           <label class="form-field"><span>Kraj dogodka</span><input class="form-input" name="kraj" type="text" /></label>
           <label class="form-field" style="grid-column:1/-1;"><span>Sporočilo</span><textarea class="form-input" name="message" rows="4" placeholder="Kaj si želiš, posebne želje, vprašanja …"></textarea></label>
         </div>
+        <label class="consent">
+          <input type="checkbox" name="soglasje" value="da" required />
+          <span>Seznanjen/-a sem z <a href="zasebnost.html" target="_blank" rel="noopener">obvestilom o varstvu osebnih podatkov</a> in se strinjam, da moje podatke uporabite za odgovor na povpraševanje. *</span>
+        </label>
         <button type="submit" class="btn-primary" style="margin-top:24px;border:none;cursor:pointer;">Pošlji povpraševanje</button>
         <p id="formStatus" role="status" aria-live="polite" style="margin-top:16px;font-size:14px;line-height:1.6;min-height:1em;"></p>
       </form>
@@ -964,7 +961,7 @@
       </div>
     </div>
     <div class="footer-bottom" style="display:flex;justify-content:space-between;align-items:center;padding-top:24px;flex-wrap:wrap;gap:12px;">
-      <p style="font-size:13px;color:rgba(255,255,255,0.25);">© 2026 Due Flame. Vse pravice pridržane.</p>
+      <p style="font-size:13px;color:rgba(255,255,255,0.25);">© 2026 Due Flame. Vse pravice pridržane. · <a href="zasebnost.html" class="footer-legal">Varstvo podatkov</a></p>
       <p style="font-size:13px;color:rgba(255,255,255,0.25);">Pizza Napoletana Catering · Slovenija</p>
     </div>
   </div>
@@ -1002,6 +999,11 @@
     #menuBtn { display: none !important; }
   }
 
+  .footer-legal { color: rgba(255,255,255,0.45); text-decoration: underline; text-underline-offset: 3px; transition: opacity 0.2s ease; }
+  .footer-legal:hover { opacity: 0.75; color: #fff; }
+  .footer-legal:active { opacity: 0.6; }
+  .footer-legal:focus-visible { outline: 2px solid #E63C1E; outline-offset: 2px; }
+
   /* OBRAZEC */
   .form-field { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
   .form-field > span { font-size: 12px; color: rgba(255,255,255,0.45); letter-spacing: 0.1em; text-transform: uppercase; }
@@ -1013,6 +1015,13 @@
   .form-input.invalid { border-color: #E63C1E; }
   .inquiry-form .btn-primary:focus-visible, .inquiry-link:focus-visible { outline: 2px solid #E63C1E; outline-offset: 3px; }
   .inquiry-form .btn-primary[disabled] { opacity: 0.6; cursor: wait; }
+  .consent { display: flex; gap: 12px; align-items: flex-start; margin-top: 20px; font-size: 13px; line-height: 1.6; color: rgba(255,255,255,0.55); cursor: pointer; }
+  .consent input { flex-shrink: 0; width: 18px; height: 18px; margin-top: 2px; accent-color: #E63C1E; cursor: pointer; }
+  .consent input:focus-visible { outline: 2px solid #E63C1E; outline-offset: 2px; }
+  .consent.invalid span { color: #ff8a70; }
+  .consent a { color: #FF6B35; text-decoration: underline; text-underline-offset: 2px; transition: opacity 0.2s ease; }
+  .consent a:hover { opacity: 0.8; }
+  .consent a:focus-visible { outline: 2px solid #E63C1E; outline-offset: 2px; }
   .inquiry-link { display: inline-block; font-size: 13px; color: #E63C1E; font-family: 'Oswald', sans-serif; letter-spacing: 0.1em; text-transform: uppercase; text-decoration: none; transition: transform 0.25s cubic-bezier(0.34,1.56,0.64,1), opacity 0.2s ease; }
   .inquiry-link:hover { transform: translateX(4px); }
   .inquiry-link:active { transform: translateX(1px); opacity: 0.8; }
@@ -1405,11 +1414,11 @@ void main(){
     e.preventDefault();
     let bad = null;
     form.querySelectorAll('[required]').forEach(el => {
-      const ok = el.value.trim() && (el.type !== 'email' || /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(el.value.trim()));
-      el.classList.toggle('invalid', !ok);
+      const ok = el.type === 'checkbox' ? el.checked : el.value.trim() && (el.type !== 'email' || /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(el.value.trim()));
+      (el.type === 'checkbox' ? el.closest('.consent') : el).classList.toggle('invalid', !ok);
       if (!ok && !bad) bad = el;
     });
-    if (bad) { say('Prosimo, izpolni ime in veljaven e-poštni naslov.', false); bad.focus(); return; }
+    if (bad) { say(bad.type === 'checkbox' ? 'Prosimo, potrdi obvestilo o varstvu podatkov.' : 'Prosimo, izpolni ime in veljaven e-poštni naslov.', false); bad.focus(); return; }
     const data = Object.fromEntries(new FormData(form));
     if (!WEB3FORMS_KEY) {
       const body = ['Ime: ' + data.name, 'E-pošta: ' + data.email, 'Telefon: ' + (data.phone || '-'), 'Vrsta dogodka: ' + (data.vrsta_dogodka || '-'),
